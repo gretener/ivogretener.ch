@@ -108,6 +108,7 @@ main > .wrap:first-child > .photo:first-child, main > .wrap:first-child > pictur
 .about > .ph, .about > .photo, .about > picture > .photo { flex: 0 1 360px; max-width: 360px; min-width: min(100%, 240px); margin-top: 24px; }
 .about-text { flex: 1 1 520px; max-width: 720px; display: flex; flex-direction: column; gap: 28px; }
 .about-text > .mono { margin: 0; }
+.cv dd { white-space: pre-line; }
 .cv { flex: none; border-top: 1px solid var(--line); padding-top: 24px; margin-top: 12px; }
 .contact { display: flex; flex-wrap: wrap; gap: 48px 80px; justify-content: space-between; align-items: flex-end; }
 .contact > div:first-child { flex: 1 1 520px; display: flex; flex-direction: column; gap: 24px; }
