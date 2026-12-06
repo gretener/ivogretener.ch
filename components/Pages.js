@@ -2,6 +2,7 @@ import Link from "next/link";
 import { site, t, paths, projects, alts } from "@/lib/content";
 import { Header, Footer, ContactBand, BusinessData } from "./Frame";
 import Photo from "./Photo";
+import ContactForm from "./ContactForm";
 import { privacy } from "@/lib/privacy";
 import { projectLd } from "@/lib/seo";
 
@@ -231,12 +232,13 @@ export function AboutPage({ lang }) {
           <div>
             <h2 className="h2">{s.contactHeading}</h2>
             <p className="body">{s.contactText}</p>
+            <div className="contact-links">
+              <p className="mono">{s.form.or}</p>
+              <a href={`mailto:${site.email}?subject=${encodeURIComponent(s.mailSubject)}`}>{site.email}</a>
+              <a href={`tel:${site.phoneLink}`}>{site.phone}</a>
+            </div>
           </div>
-          <div className="contact-links">
-            <a className="btn" href={`mailto:${site.email}?subject=${encodeURIComponent(s.mailSubject)}`}>{s.writeEmail}</a>
-            <a href={`mailto:${site.email}`}>{site.email}</a>
-            <a href={`tel:${site.phoneLink}`}>{site.phone}</a>
-          </div>
+          <ContactForm f={s.form} lang={lang} privacyHref={paths[lang].privacy} privacyLabel={s.privacy} />
         </section>
       </main>
       <Footer lang={lang} />
