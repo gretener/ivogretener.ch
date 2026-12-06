@@ -37,6 +37,14 @@ immobilien-fotograf.ch (not this repo).
   `app/robots.js`.
 - `scripts/fotos.mjs` – runs before every build: makes `-1280` phone copies and
   `.webp` copies of every photo. WebP files are not in git (made on GitHub).
+- Contact form: `components/ContactForm.js` (About page, `#kontakt`) posts to
+  `public/kontakt.php` (PHP `mail()` to ivo@ivogretener.ch; honeypot + 3-second
+  spam check). Host is Infomaniak: `mail()` must be switched on for the site
+  (Manager → site → Advanced settings → PHP/Apache) and "Sender Email" set to an
+  existing mailbox, else it answers `{"ok":false}` / 500. Local preview can't run PHP.
+- Privacy text: from Legally ok HTML exports (in `_inbox`); drop the h1 and the
+  "external web services / Legally ok" section, replace gretener@gmail.com with
+  ivo@ivogretener.ch, keep the credit line. Current: scan of 6.12.2026.
 - `ANLEITUNG.md` – older manual for Ivo (manual upload parts are outdated).
 
 ## Adding a project (the most common task)
