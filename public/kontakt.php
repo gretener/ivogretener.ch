@@ -3,7 +3,7 @@
 // Answers with JSON when the page sent it in the background, otherwise sends the visitor back to the page.
 
 const TO = 'ivo@ivogretener.ch';
-const FROM = 'website@ivogretener.ch'; // must be an address on this domain, or the mail lands in spam
+const FROM = 'ivo@ivogretener.ch'; // Infomaniak: must be an existing mailbox, same as "Sender Email" in the site's advanced settings
 
 $wantsJson = stripos($_SERVER['HTTP_ACCEPT'] ?? '', 'application/json') !== false;
 
